@@ -23,7 +23,9 @@
   box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: var(--cream);
@@ -65,7 +67,7 @@ h2 {
   color: var(--gold);
 }
 
-/* Snowfall */
+/* SNOWFALL */
 .snowflake {
   position: fixed;
   top: -15px;
@@ -77,10 +79,12 @@ h2 {
 }
 
 @keyframes snowfall {
-  to { transform: translateY(110vh) rotate(360deg); }
+  to {
+    transform: translateY(110vh) rotate(360deg);
+  }
 }
 
-/* Opening envelope */
+/* OPENING ENVELOPE */
 #opening {
   min-height: 100vh;
   background:
@@ -147,7 +151,9 @@ h2 {
   color: var(--green);
 }
 
-.envelope-letter .script { font-size: 36px; }
+.envelope-letter .script {
+  font-size: 36px;
+}
 
 .envelope.open:before {
   transform: rotateX(180deg);
@@ -173,7 +179,7 @@ h2 {
   color: var(--dark);
 }
 
-/* Main invitation */
+/* INVITATION */
 #invitation {
   background: var(--cream);
   min-height: 570px;
@@ -216,13 +222,15 @@ h2 {
   line-height: 1.7;
 }
 
-/* Scratch card */
+/* SCRATCH CARD */
 #scratch-section {
   background: var(--green);
   color: var(--cream);
 }
 
-#scratch-section h2 { color: var(--cream); }
+#scratch-section h2 {
+  color: var(--cream);
+}
 
 .scratch-box {
   width: min(330px, 90vw);
@@ -241,7 +249,9 @@ h2 {
   padding: 15px;
 }
 
-.scratch-message .script { font-size: 36px; }
+.scratch-message .script {
+  font-size: 36px;
+}
 
 #scratchCanvas {
   position: absolute;
@@ -252,7 +262,7 @@ h2 {
   cursor: crosshair;
 }
 
-/* Save the date */
+/* SAVE THE DATE */
 #save-date {
   background: #efe6d5;
 }
@@ -270,13 +280,15 @@ h2 {
   font-size: 13px;
 }
 
-/* Countdown */
+/* COUNTDOWN */
 #countdown {
   background: var(--dark);
   color: var(--cream);
 }
 
-#countdown h2 { color: var(--cream); }
+#countdown h2 {
+  color: var(--cream);
+}
 
 .countdown-grid {
   display: flex;
@@ -286,7 +298,9 @@ h2 {
   margin-top: 35px;
 }
 
-.count-box { min-width: 65px; }
+.count-box {
+  min-width: 65px;
+}
 
 .count-box strong {
   display: block;
@@ -301,7 +315,7 @@ h2 {
   letter-spacing: 2px;
 }
 
-/* Special day */
+/* SPECIAL DAY */
 #special-day {
   background: var(--cream);
 }
@@ -313,7 +327,7 @@ h2 {
   margin-top: 20px;
 }
 
-/* Wedding schedule */
+/* ANIMATED WEDDING SCHEDULE */
 #schedule {
   background: #efe6d5;
 }
@@ -384,13 +398,15 @@ h2 {
   color: var(--green);
 }
 
-/* Ceremony */
+/* WEDDING CEREMONY */
 #ceremony {
   background: var(--green);
   color: var(--cream);
 }
 
-#ceremony h2 { color: var(--cream); }
+#ceremony h2 {
+  color: var(--cream);
+}
 
 .detail-card {
   max-width: 540px;
@@ -419,7 +435,7 @@ h2 {
   padding-bottom: 5px;
 }
 
-/* Lunch */
+/* LUNCH */
 #lunch {
   background: #efe6d5;
 }
@@ -439,14 +455,16 @@ h2 {
   line-height: 2;
 }
 
-/* Closing */
+/* CLOSING */
 #closing {
   background: var(--dark);
   color: var(--cream);
   padding: 100px 20px;
 }
 
-#closing h2 { color: var(--cream); }
+#closing h2 {
+  color: var(--cream);
+}
 
 .closing-names {
   font-family: 'Great Vibes', cursive;
@@ -464,7 +482,7 @@ footer {
   letter-spacing: 2px;
 }
 
-/* Reveal animations */
+/* SCROLL REVEAL */
 .reveal {
   opacity: 0;
   transform: translateY(25px);
@@ -476,7 +494,7 @@ footer {
   transform: translateY(0);
 }
 
-/* Music button */
+/* MUSIC BUTTON */
 .music {
   position: fixed;
   right: 20px;
@@ -499,24 +517,36 @@ footer {
 }
 
 @media(max-width: 500px) {
-  section { padding: 70px 18px; }
-  .schedule:before { left: 77px; }
+  section {
+    padding: 70px 18px;
+  }
+
+  .schedule:before {
+    left: 77px;
+  }
+
   .event {
     grid-template-columns: 65px 24px 1fr;
     gap: 10px;
   }
-  .event-time { font-size: 10px; }
-  .event-name { font-size: 19px; }
+
+  .event-time {
+    font-size: 10px;
+  }
+
+  .event-name {
+    font-size: 19px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- Snowfall -->
+<!-- SNOWFALL -->
 <div id="snow"></div>
 
-<!-- Opening envelope -->
+<!-- OPENING ENVELOPE -->
 <section id="opening">
   <p class="opening-label">A CELEBRATION OF LOVE</p>
 
@@ -536,7 +566,7 @@ footer {
   </button>
 </section>
 
-<!-- Main invitation -->
+<!-- MAIN INVITATION -->
 <section id="invitation">
   <p class="subtitle">Together with their families</p>
   <div class="ornament">❧ ✧ ❧</div>
@@ -560,11 +590,12 @@ footer {
   </p>
 </section>
 
-<!-- Scratch to reveal -->
+<!-- SCRATCH TO REVEAL -->
 <section id="scratch-section">
   <p class="subtitle">A little surprise</p>
   <h2>Scratch to Reveal</h2>
   <div class="small-line"></div>
+
   <p style="font-size:12px;line-height:2">
     Gently scratch the card to reveal our special date.
   </p>
@@ -579,7 +610,7 @@ footer {
   </div>
 </section>
 
-<!-- Save the date -->
+<!-- SAVE THE DATE -->
 <section id="save-date" class="reveal">
   <p class="subtitle">Mark Your Calendar</p>
   <h2>Save the Date</h2>
@@ -587,10 +618,12 @@ footer {
   <div class="date-number">16</div>
   <p class="date-month">DECEMBER 2026</p>
   <div class="small-line"></div>
-  <p style="letter-spacing:3px;font-size:12px">WEDNESDAY · 10:00 AM</p>
+  <p style="letter-spacing:3px;font-size:12px">
+    WEDNESDAY · 10:00 AM
+  </p>
 </section>
 
-<!-- Countdown -->
+<!-- COUNTDOWN -->
 <section id="countdown" class="reveal">
   <p class="subtitle">The celebration begins in</p>
   <h2>Counting Our Blessings</h2>
@@ -600,14 +633,17 @@ footer {
       <strong id="days">00</strong>
       <span>DAYS</span>
     </div>
+
     <div class="count-box">
       <strong id="hours">00</strong>
       <span>HOURS</span>
     </div>
+
     <div class="count-box">
       <strong id="minutes">00</strong>
       <span>MINUTES</span>
     </div>
+
     <div class="count-box">
       <strong id="seconds">00</strong>
       <span>SECONDS</span>
@@ -615,24 +651,28 @@ footer {
   </div>
 </section>
 
-<!-- Special day -->
+<!-- SPECIAL DAY -->
 <section id="special-day" class="reveal">
   <p class="subtitle">A day filled with love and blessings</p>
   <h2>It's Our Special Day!</h2>
   <div class="special-script">Two Hearts. One Covenant.</div>
   <div class="ornament">❧ ✧ ❧</div>
+
   <p class="invite-text">
     A beautiful beginning, a promise for a lifetime,
     and a celebration made more meaningful with you.
   </p>
 </section>
 
-<!-- Wedding schedule -->
+<!-- WEDDING SCHEDULE -->
 <section id="schedule" class="reveal">
   <p class="subtitle">The Celebration</p>
   <h2>Wedding Schedule</h2>
   <div class="small-line"></div>
-  <p style="font-size:12px">16 December 2026 · 10:00 AM – 1:00 PM</p>
+
+  <p style="font-size:12px">
+    16 December 2026 · 10:00 AM – 1:00 PM
+  </p>
 
   <div class="schedule">
 
@@ -693,7 +733,7 @@ footer {
   </div>
 </section>
 
-<!-- Wedding ceremony -->
+<!-- WEDDING CEREMONY -->
 <section id="ceremony">
   <p class="subtitle">With God's Grace</p>
   <h2>The Wedding Ceremony</h2>
@@ -703,7 +743,9 @@ footer {
     <p class="subtitle">Wednesday</p>
     <h3>16 December 2026</h3>
     <p>10:00 AM onwards</p>
+
     <div class="small-line"></div>
+
     <h3>St. John's Lutheran Church</h3>
     <p>Ramarao Peta, Kakinada</p>
 
@@ -715,7 +757,7 @@ footer {
   </div>
 </section>
 
-<!-- Lunch -->
+<!-- LUNCH -->
 <section id="lunch" class="reveal">
   <p class="subtitle">Let's Celebrate Together</p>
   <div class="lunch-title">Lunch</div>
@@ -724,22 +766,30 @@ footer {
 
   <div class="lunch-card">
     <p class="subtitle">16 December 2026</p>
-    <h2 style="font-size:30px">Immediately After the Ceremony</h2>
+
+    <h2 style="font-size:30px">
+      Immediately After the Ceremony
+    </h2>
+
     <div class="small-line"></div>
+
     <p>St. John's Lutheran Church</p>
     <p>Ramarao Peta, Kakinada</p>
+
     <p style="margin-top:15px;font-family:'Cormorant Garamond',serif;font-size:20px">
       We look forward to celebrating with you!
     </p>
   </div>
 </section>
 
-<!-- Closing -->
+<!-- CLOSING -->
 <section id="closing">
   <p class="subtitle">With Love & Blessings</p>
   <h2>Thank You</h2>
   <div class="ornament">❧ ✧ ❧</div>
+
   <div class="closing-names">Krupa & Gireesh</div>
+
   <p style="font-size:12px;line-height:2">
     Your presence, prayers and blessings<br>
     mean the world to us.
@@ -750,17 +800,22 @@ footer {
   MADE WITH LOVE · KRUPA & GIREESH · 2026
 </footer>
 
-<!-- Music player -->
+<!-- BACKGROUND MUSIC -->
 <audio id="music" loop preload="auto">
   <source src="wedding-music.mp3" type="audio/mpeg">
 </audio>
 
-<button class="music" id="musicBtn" onclick="toggleMusic()" aria-label="Play or pause music">♫</button>
+<button class="music" id="musicBtn"
+        onclick="toggleMusic()" aria-label="Play or pause music">
+  ♫
+</button>
 
 <script>
-// Open the invitation
+
+// OPEN INVITATION
 function openInvitation() {
   document.getElementById('envelope').classList.add('open');
+
   setTimeout(() => {
     document.getElementById('invitation').scrollIntoView({
       behavior: 'smooth'
@@ -768,21 +823,23 @@ function openInvitation() {
   }, 700);
 }
 
-// Snowfall
+// SNOWFALL
 const snowContainer = document.getElementById('snow');
 
 for (let i = 0; i < 35; i++) {
   const snow = document.createElement('div');
+
   snow.className = 'snowflake';
   snow.textContent = '❄';
   snow.style.left = Math.random() * 100 + 'vw';
   snow.style.fontSize = (8 + Math.random() * 12) + 'px';
   snow.style.animationDuration = (6 + Math.random() * 10) + 's';
   snow.style.animationDelay = Math.random() * 8 + 's';
+
   snowContainer.appendChild(snow);
 }
 
-// Scratch card
+// SCRATCH CARD
 const canvas = document.getElementById('scratchCanvas');
 const ctx = canvas.getContext('2d');
 
@@ -827,12 +884,21 @@ canvas.addEventListener('pointerdown', (e) => {
 });
 
 canvas.addEventListener('pointermove', scratch);
-canvas.addEventListener('pointerup', () => scratching = false);
-canvas.addEventListener('pointercancel', () => scratching = false);
 
-// Countdown
+canvas.addEventListener('pointerup', () => {
+  scratching = false;
+});
+
+canvas.addEventListener('pointercancel', () => {
+  scratching = false;
+});
+
+// COUNTDOWN
 function updateCountdown() {
-  const weddingDate = new Date('2026-12-16T10:00:00+05:30').getTime();
+  const weddingDate = new Date(
+    '2026-12-16T10:00:00+05:30'
+  ).getTime();
+
   const now = Date.now();
   const difference = weddingDate - now;
 
@@ -860,7 +926,7 @@ function updateCountdown() {
 updateCountdown();
 setInterval(updateCountdown, 1000);
 
-// Scroll reveal and schedule animation
+// SCROLL REVEAL AND SCHEDULE ANIMATION
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -874,7 +940,7 @@ document.querySelectorAll('.reveal, #schedule').forEach(section => {
   observer.observe(section);
 });
 
-// Music player
+// MUSIC PLAYER
 function toggleMusic() {
   const music = document.getElementById('music');
   const btn = document.getElementById('musicBtn');
@@ -893,6 +959,7 @@ function toggleMusic() {
     btn.textContent = '♫';
   }
 }
+
 </script>
 
 </body>
